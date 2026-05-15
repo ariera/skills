@@ -1,0 +1,4 @@
+interface:
+  display_name: "Django Manage CLI"
+  short_description: "Run and troubleshoot daily Django CLI workflows"
+  default_prompt: "Use $django-manage-cli to choose and run the right manage.py command sequence for my task."
